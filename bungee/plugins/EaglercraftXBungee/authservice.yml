@@ -15,3 +15,7 @@ too_many_registrations_message: '&cThe maximum number of registrations has been 
 need_vanilla_to_register_message: '&cYou need to log in with a vanilla account to use this command'
 override_eagler_to_vanilla_skins: false
 max_registration_per_ip: -1
+
+
+
+

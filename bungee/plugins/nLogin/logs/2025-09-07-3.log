@@ -1,0 +1,45 @@
+[2025/09/07 09:37:24]: §9          __             _       
+[2025/09/07 09:37:24]: §9  _ __   / /  ___   __ _(_)_ __  
+[2025/09/07 09:37:24]: §9 | '_ \ / /  / _ \ / _` | | '_ \ 
+[2025/09/07 09:37:24]: §9 | | | / /__| (_) | (_| | | | | |
+[2025/09/07 09:37:24]: §9 |_| |_\____/\___/ \__, |_|_| |_|
+[2025/09/07 09:37:24]: §9                  |___/            
+[2025/09/07 09:37:24]: §9 By: www.nickuc.com - V 10.4.23 DEVELOPMENT
+[2025/09/07 09:37:24]: §9 
+[2025/09/07 09:37:24]: §3[nLogin] [DEBUG] All settings were loaded in 219 ms.
+[2025/09/07 09:37:24]: §3[nLogin] [DEBUG] Loading the messages_en.yml message file...
+[2025/09/07 09:37:24]: §3[nLogin] [DEBUG] All plugin messages were loaded in 98 ms (languageByClient=false).
+[2025/09/07 09:37:24]: §3[nLogin] [DEBUG] All proxy settings were loaded in 15 ms.
+[2025/09/07 09:37:24]: §3[nLogin] [DEBUG] Loading database...
+[2025/09/07 09:37:25]: §3[nLogin] [DEBUG] Starting logger filter...
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:37:30]:  §bThank you so much for choosing nLogin! §4<3
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:37:30]:  §4For your safety, please read the message below:
+[2025/09/07 09:37:30]:   §cNever download nLogin from unknown sources.
+[2025/09/07 09:37:30]:   §cA modified version may contain malicious software.
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:37:30]:  §3Trusted sources:
+[2025/09/07 09:37:30]:   §bwww.nickuc.com
+[2025/09/07 09:37:30]:   §bwww.github.com/nickuc
+[2025/09/07 09:37:30]:   §bOpeNLogin installer (from Spigot or GitHub)
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:37:30]:  §3Official support channels:
+[2025/09/07 09:37:30]:   §bDiscord group: §fwww.nickuc.com/discord
+[2025/09/07 09:37:30]:   §bDocumentation: §fdocs.nickuc.com/nlogin/
+[2025/09/07 09:37:30]:   §bEmail: §fsupport@nickuc.com
+[2025/09/07 09:37:30]:   §bYouTube: §fyoutube.com/nickuc
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:37:30]:  §eTo remove this warning, log in with "nlogin.admin" permission on the server
+[2025/09/07 09:37:30]:  §eand click the "Setup plugin" button to configure your plugin.
+[2025/09/07 09:37:30]: 
+[2025/09/07 09:38:40]: §e[nLogin] [WARN] Event listener from com.nickuc.login.ΓρΔπΓνψΦδτ (PreLoginEvent) took 80ms to process!
+[2025/09/07 09:38:47]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:38:47.098, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2025/09/07 09:38:47]: [nLogin] The user nivinpro9 has successfully logged in.
+[2025/09/07 09:40:21]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:40:21.7, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2025/09/07 09:44:42]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:44:42.435, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2025/09/07 09:44:42]: [nLogin] The user nivinpro9 has successfully logged in.
+[2025/09/07 09:45:43]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:45:43.611, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
+[2025/09/07 09:47:05]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:47:05.896, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_ip, last_seen, settings] columns)
+[2025/09/07 09:47:05]: [nLogin] The user nivinpro9 has successfully logged in.
+[2025/09/07 09:47:33]: §3[nLogin] [DEBUG] [SQLite] [UPDATE]: "UPDATE `nlogin` SET `last_name` = 'nivinpro9', `unique_id` = 4df1ec90be0f38db83238a7809fc8069,  `mojang_id` = null,  `bedrock_id` = null,  `password` = '$2a$10$6exmKFtRbyLgUn5cKK4eie5XihvWZHvzpLEG0wZHzkRNSne1pOR3C', `last_ip` = '0:0:0:0:0:0:0:1', `creation_date` = 2025-09-07 09:24:34.153, `last_seen` = 2025-09-07 09:47:33.521, `email` = null, `discord` = null, `settings` = '{"settings":[{"value":"lobby","key":"last-server"},{"value":"en","key":"language"}],"version":0}' WHERE `ai` = 1" (applied to [last_seen, settings] columns)
